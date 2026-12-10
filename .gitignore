@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+coverage/
+.playwright-cli/
+output/playwright/*.log
+output/playwright/*.zip
+npm-debug.log*

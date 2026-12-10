@@ -1,0 +1,77 @@
+{
+  "environment": "Production build, localhost, Edge, cache navigateur désactivé, cache serveur chaud, sans ralentissement CPU/réseau",
+  "results": [
+    {
+      "width": 390,
+      "run": 1,
+      "lcp": 172,
+      "cls": 0,
+      "ttfb": 24.40000009536743,
+      "domContentLoaded": 102.40000009536743,
+      "transferredBytes": 357842,
+      "requests": 18,
+      "heroSource": "http://127.0.0.1:3001/_next/image?url=%2Fimages%2Fthieboudienne.webp&w=384&q=75",
+      "jsBytes": 155772
+    },
+    {
+      "width": 390,
+      "run": 2,
+      "lcp": 108,
+      "cls": 0,
+      "ttfb": 7.900000095367432,
+      "domContentLoaded": 39.700000286102295,
+      "transferredBytes": 357842,
+      "requests": 18,
+      "heroSource": "http://127.0.0.1:3001/_next/image?url=%2Fimages%2Fthieboudienne.webp&w=384&q=75",
+      "jsBytes": 155772
+    },
+    {
+      "width": 390,
+      "run": 3,
+      "lcp": 120,
+      "cls": 0,
+      "ttfb": 8.600000381469727,
+      "domContentLoaded": 110.90000009536743,
+      "transferredBytes": 357842,
+      "requests": 18,
+      "heroSource": "http://127.0.0.1:3001/_next/image?url=%2Fimages%2Fthieboudienne.webp&w=384&q=75",
+      "jsBytes": 155772
+    },
+    {
+      "width": 1440,
+      "run": 1,
+      "lcp": 144,
+      "cls": 0,
+      "ttfb": 16.300000190734863,
+      "domContentLoaded": 54.40000009536743,
+      "transferredBytes": 528810,
+      "requests": 23,
+      "heroSource": "http://127.0.0.1:3001/_next/image?url=%2Fimages%2Fthieboudienne.webp&w=640&q=75",
+      "jsBytes": 155772
+    },
+    {
+      "width": 1440,
+      "run": 2,
+      "lcp": 116,
+      "cls": 0,
+      "ttfb": 6.100000381469727,
+      "domContentLoaded": 51.10000038146973,
+      "transferredBytes": 528810,
+      "requests": 23,
+      "heroSource": "http://127.0.0.1:3001/_next/image?url=%2Fimages%2Fthieboudienne.webp&w=640&q=75",
+      "jsBytes": 155772
+    },
+    {
+      "width": 1440,
+      "run": 3,
+      "lcp": 152,
+      "cls": 0,
+      "ttfb": 15.599999904632568,
+      "domContentLoaded": 66.59999990463257,
+      "transferredBytes": 528810,
+      "requests": 23,
+      "heroSource": "http://127.0.0.1:3001/_next/image?url=%2Fimages%2Fthieboudienne.webp&w=640&q=75",
+      "jsBytes": 155772
+    }
+  ]
+}

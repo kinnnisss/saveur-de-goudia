@@ -1,0 +1,1145 @@
+{
+  "browser": "158.0.4370.61",
+  "checks": [
+    "Aucun débordement 320×568: []",
+    "Cibles tactiles >=44px 320×568: []",
+    "Catégories sans libellé tronqué 320×568",
+    "Espace réservé sous la navigation 320×568",
+    "Sections conservées 320×568",
+    "Action principale visible dès l’arrivée 320×568",
+    "320×568 : axe []",
+    "Aucun débordement 360×640: []",
+    "Cibles tactiles >=44px 360×640: []",
+    "Catégories sans libellé tronqué 360×640",
+    "Espace réservé sous la navigation 360×640",
+    "Sections conservées 360×640",
+    "Aucun débordement 390×844: []",
+    "Cibles tactiles >=44px 390×844: []",
+    "Catégories sans libellé tronqué 390×844",
+    "Espace réservé sous la navigation 390×844",
+    "Sections conservées 390×844",
+    "390×844 : axe []",
+    "Aucun débordement 430×932: []",
+    "Cibles tactiles >=44px 430×932: []",
+    "Catégories sans libellé tronqué 430×932",
+    "Espace réservé sous la navigation 430×932",
+    "Sections conservées 430×932",
+    "Aucun débordement 600×900: []",
+    "Cibles tactiles >=44px 600×900: []",
+    "Catégories sans libellé tronqué 600×900",
+    "Espace réservé sous la navigation 600×900",
+    "Sections conservées 600×900",
+    "Aucun débordement 640×900: []",
+    "Cibles tactiles >=44px 640×900: []",
+    "Catégories sans libellé tronqué 640×900",
+    "Espace réservé sous la navigation 640×900",
+    "Sections conservées 640×900",
+    "Formules en rangées lisibles 640×900",
+    "Aucun débordement 767×1024: []",
+    "Cibles tactiles >=44px 767×1024: []",
+    "Catégories sans libellé tronqué 767×1024",
+    "Espace réservé sous la navigation 767×1024",
+    "Sections conservées 767×1024",
+    "Formules en rangées lisibles 767×1024",
+    "Aucun débordement 768×1024: []",
+    "Cibles tactiles >=44px 768×1024: []",
+    "Catégories sans libellé tronqué 768×1024",
+    "Espace réservé sous la navigation 768×1024",
+    "Sections conservées 768×1024",
+    "Formules en rangées lisibles 768×1024",
+    "768×1024 : axe []",
+    "Aucun débordement 820×1180: []",
+    "Cibles tactiles >=44px 820×1180: []",
+    "Catégories sans libellé tronqué 820×1180",
+    "Espace réservé sous la navigation 820×1180",
+    "Sections conservées 820×1180",
+    "Formules en rangées lisibles 820×1180",
+    "Aucun débordement 1023×768: []",
+    "Cibles tactiles >=44px 1023×768: []",
+    "Catégories sans libellé tronqué 1023×768",
+    "Espace réservé sous la navigation 1023×768",
+    "Sections conservées 1023×768",
+    "Formules en rangées lisibles 1023×768",
+    "Aucun débordement 1024×768: []",
+    "Cibles tactiles >=44px 1024×768: []",
+    "Catégories sans libellé tronqué 1024×768",
+    "Espace réservé sous la navigation 1024×768",
+    "Sections conservées 1024×768",
+    "1024×768 : axe []",
+    "Aucun débordement 1280×900: []",
+    "Cibles tactiles >=44px 1280×900: []",
+    "Catégories sans libellé tronqué 1280×900",
+    "Espace réservé sous la navigation 1280×900",
+    "Sections conservées 1280×900",
+    "Aucun débordement 1440×1000: []",
+    "Cibles tactiles >=44px 1440×1000: []",
+    "Catégories sans libellé tronqué 1440×1000",
+    "Espace réservé sous la navigation 1440×1000",
+    "Sections conservées 1440×1000",
+    "1440×1000 : axe []",
+    "Aucun débordement 1920×1080: []",
+    "Cibles tactiles >=44px 1920×1080: []",
+    "Catégories sans libellé tronqué 1920×1080",
+    "Espace réservé sous la navigation 1920×1080",
+    "Sections conservées 1920×1080",
+    "Aucun débordement 667×375: []",
+    "Cibles tactiles >=44px 667×375: []",
+    "Catégories sans libellé tronqué 667×375",
+    "Espace réservé sous la navigation 667×375",
+    "Sections conservées 667×375",
+    "Action principale visible dès l’arrivée 667×375",
+    "Formules en rangées lisibles 667×375",
+    "Aucun débordement 844×390: []",
+    "Cibles tactiles >=44px 844×390: []",
+    "Catégories sans libellé tronqué 844×390",
+    "Espace réservé sous la navigation 844×390",
+    "Sections conservées 844×390",
+    "Action principale visible dès l’arrivée 844×390",
+    "Formules en rangées lisibles 844×390",
+    "844×390 : axe []",
+    "Aucun débordement 320×568 texte 200%: []",
+    "Cibles tactiles >=44px 320×568 texte 200%: []",
+    "Catégories sans libellé tronqué 320×568 texte 200%",
+    "Espace réservé sous la navigation 320×568 texte 200%",
+    "Sections conservées 320×568 texte 200%",
+    "320×568 texte 200% : axe []",
+    "Aucun débordement 390×844 texte 200%: []",
+    "Cibles tactiles >=44px 390×844 texte 200%: []",
+    "Catégories sans libellé tronqué 390×844 texte 200%",
+    "Espace réservé sous la navigation 390×844 texte 200%",
+    "Sections conservées 390×844 texte 200%",
+    "390×844 texte 200% : axe []",
+    "Aucun débordement 768×1024 texte 200%: []",
+    "Cibles tactiles >=44px 768×1024 texte 200%: []",
+    "Catégories sans libellé tronqué 768×1024 texte 200%",
+    "Espace réservé sous la navigation 768×1024 texte 200%",
+    "Sections conservées 768×1024 texte 200%",
+    "Formules en rangées lisibles 768×1024 texte 200%",
+    "768×1024 texte 200% : axe []",
+    "Notification au-dessus de la navigation basse",
+    "Panier et total fonctionnels à 320px",
+    "Panier sans défilement horizontal à 320px",
+    "panier 320px : axe []",
+    "Navigation et focus vers les formules conservés",
+    "Fenêtre de formule adaptée au petit écran",
+    "Mouvement réduit conservé",
+    "Aucune erreur console ou HTTP []"
+  ],
+  "layouts": [
+    {
+      "width": 320,
+      "height": 568,
+      "viewport": [
+        320,
+        568
+      ],
+      "client": 320,
+      "document": 320,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 320,
+        "height": 626.75
+      },
+      "cta": {
+        "x": 20,
+        "y": 394.359375,
+        "width": 280,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 491.203125,
+        "width": 320,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 20,
+        "y": 5315.984375,
+        "width": 280,
+        "height": 305.375
+      },
+      "plans": {
+        "x": 20,
+        "y": 5315.984375,
+        "width": 280,
+        "height": 948.125
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "viewport": [
+        360,
+        640
+      ],
+      "client": 360,
+      "document": 360,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 360,
+        "height": 605.953125
+      },
+      "cta": {
+        "x": 20,
+        "y": 394.359375,
+        "width": 320,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 563.203125,
+        "width": 360,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 20,
+        "y": 5322.40625,
+        "width": 320,
+        "height": 305.375
+      },
+      "plans": {
+        "x": 20,
+        "y": 5322.40625,
+        "width": 320,
+        "height": 948.125
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "viewport": [
+        390,
+        844
+      ],
+      "client": 390,
+      "document": 390,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 390,
+        "height": 767.6875
+      },
+      "cta": {
+        "x": 20,
+        "y": 556.09375,
+        "width": 350,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 767.203125,
+        "width": 390,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 20,
+        "y": 5445.359375,
+        "width": 350,
+        "height": 305.375
+      },
+      "plans": {
+        "x": 20,
+        "y": 5445.359375,
+        "width": 350,
+        "height": 948.125
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "viewport": [
+        430,
+        932
+      ],
+      "client": 430,
+      "document": 430,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 430,
+        "height": 777
+      },
+      "cta": {
+        "x": 20,
+        "y": 565.40625,
+        "width": 390,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 855.203125,
+        "width": 430,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 20,
+        "y": 5612.171875,
+        "width": 390,
+        "height": 305.375
+      },
+      "plans": {
+        "x": 20,
+        "y": 5612.171875,
+        "width": 390,
+        "height": 948.125
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 600,
+      "height": 900,
+      "viewport": [
+        600,
+        900
+      ],
+      "client": 600,
+      "document": 600,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 600,
+        "height": 815.96875
+      },
+      "cta": {
+        "x": 20,
+        "y": 604.375,
+        "width": 560,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 823.203125,
+        "width": 600,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 20,
+        "y": 4877.890625,
+        "width": 560,
+        "height": 279.78125
+      },
+      "plans": {
+        "x": 20,
+        "y": 4877.890625,
+        "width": 560,
+        "height": 871.34375
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 640,
+      "height": 900,
+      "viewport": [
+        640,
+        900
+      ],
+      "client": 640,
+      "document": 640,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 640,
+        "height": 653.140625
+      },
+      "cta": {
+        "x": 20,
+        "y": 465.546875,
+        "width": 177.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 823.203125,
+        "width": 640,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 20,
+        "y": 4472.28125,
+        "width": 600,
+        "height": 160.796875
+      },
+      "plans": {
+        "x": 20,
+        "y": 4472.28125,
+        "width": 600,
+        "height": 514.390625
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 767,
+      "height": 1024,
+      "viewport": [
+        767,
+        1024
+      ],
+      "client": 767,
+      "document": 767,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 767,
+        "height": 653.140625
+      },
+      "cta": {
+        "x": 63.5,
+        "y": 465.546875,
+        "width": 177.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 947.203125,
+        "width": 767,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 63.5,
+        "y": 4504.28125,
+        "width": 640,
+        "height": 160.796875
+      },
+      "plans": {
+        "x": 63.5,
+        "y": 4504.28125,
+        "width": 640,
+        "height": 514.390625
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "viewport": [
+        768,
+        1024
+      ],
+      "client": 768,
+      "document": 768,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 768,
+        "height": 648.328125
+      },
+      "cta": {
+        "x": 32,
+        "y": 468.734375,
+        "width": 177.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 947.203125,
+        "width": 768,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 32,
+        "y": 4535.5,
+        "width": 704,
+        "height": 160.796875
+      },
+      "plans": {
+        "x": 32,
+        "y": 4535.5,
+        "width": 704,
+        "height": 514.390625
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "viewport": [
+        820,
+        1180
+      ],
+      "client": 820,
+      "document": 820,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 820,
+        "height": 648.328125
+      },
+      "cta": {
+        "x": 32,
+        "y": 468.734375,
+        "width": 177.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 1103.203125,
+        "width": 820,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 32,
+        "y": 4577.09375,
+        "width": 756,
+        "height": 160.796875
+      },
+      "plans": {
+        "x": 32,
+        "y": 4577.09375,
+        "width": 756,
+        "height": 514.390625
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 1023,
+      "height": 768,
+      "viewport": [
+        1023,
+        768
+      ],
+      "client": 1023,
+      "document": 1023,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 1023,
+        "height": 648.328125
+      },
+      "cta": {
+        "x": 127.5,
+        "y": 468.734375,
+        "width": 177.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 691.203125,
+        "width": 1023,
+        "height": 76.796875
+      },
+      "reserved": 77,
+      "plan": {
+        "x": 127.5,
+        "y": 4586.6875,
+        "width": 768,
+        "height": 160.796875
+      },
+      "plans": {
+        "x": 127.5,
+        "y": 4586.6875,
+        "width": 768,
+        "height": 514.390625
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "viewport": [
+        1024,
+        768
+      ],
+      "client": 1024,
+      "document": 1024,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 1024,
+        "height": 778.765625
+      },
+      "cta": {
+        "x": 64,
+        "y": 551.171875,
+        "width": 173.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "reserved": 0,
+      "plan": {
+        "x": 64,
+        "y": 3678.765625,
+        "width": 282.65625,
+        "height": 351.96875
+      },
+      "plans": {
+        "x": 64,
+        "y": 3678.765625,
+        "width": 896,
+        "height": 351.96875
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "viewport": [
+        1280,
+        900
+      ],
+      "client": 1280,
+      "document": 1280,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 1280,
+        "height": 796.15625
+      },
+      "cta": {
+        "x": 64,
+        "y": 568.5625,
+        "width": 173.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "reserved": 0,
+      "plan": {
+        "x": 64,
+        "y": 3868.6875,
+        "width": 368,
+        "height": 326.375
+      },
+      "plans": {
+        "x": 64,
+        "y": 3868.6875,
+        "width": 1152,
+        "height": 326.375
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "viewport": [
+        1440,
+        1000
+      ],
+      "client": 1440,
+      "document": 1440,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 1440,
+        "height": 823.109375
+      },
+      "cta": {
+        "x": 80,
+        "y": 595.515625,
+        "width": 173.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "reserved": 0,
+      "plan": {
+        "x": 80,
+        "y": 3993.78125,
+        "width": 410.65625,
+        "height": 326.375
+      },
+      "plans": {
+        "x": 80,
+        "y": 3993.78125,
+        "width": 1280,
+        "height": 326.375
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "client": 1920,
+      "document": 1920,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 1920,
+        "height": 831.546875
+      },
+      "cta": {
+        "x": 320,
+        "y": 603.953125,
+        "width": 173.625,
+        "height": 52
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "reserved": 0,
+      "plan": {
+        "x": 320,
+        "y": 4002.21875,
+        "width": 410.65625,
+        "height": 326.375
+      },
+      "plans": {
+        "x": 320,
+        "y": 4002.21875,
+        "width": 1280,
+        "height": 326.375
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "viewport": [
+        667,
+        375
+      ],
+      "client": 667,
+      "document": 667,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 667,
+        "height": 408.765625
+      },
+      "cta": {
+        "x": 20,
+        "y": 201.984375,
+        "width": 177.625,
+        "height": 48
+      },
+      "nav": {
+        "x": 0,
+        "y": 314,
+        "width": 667,
+        "height": 61
+      },
+      "reserved": 61,
+      "plan": {
+        "x": 20,
+        "y": 4249.5,
+        "width": 627,
+        "height": 160.796875
+      },
+      "plans": {
+        "x": 20,
+        "y": 4249.5,
+        "width": 627,
+        "height": 514.390625
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "viewport": [
+        844,
+        390
+      ],
+      "client": 844,
+      "document": 844,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 34,
+        "width": 844,
+        "height": 464.015625
+      },
+      "cta": {
+        "x": 38,
+        "y": 254.046875,
+        "width": 177.625,
+        "height": 48
+      },
+      "nav": {
+        "x": 0,
+        "y": 329,
+        "width": 844,
+        "height": 61
+      },
+      "reserved": 61,
+      "plan": {
+        "x": 38,
+        "y": 4402.375,
+        "width": 768,
+        "height": 160.796875
+      },
+      "plans": {
+        "x": 38,
+        "y": 4402.375,
+        "width": 768,
+        "height": 514.390625
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "text": 200,
+      "viewport": [
+        320,
+        568
+      ],
+      "client": 320,
+      "document": 320,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 95.1875,
+        "width": 320,
+        "height": 1604.59375
+      },
+      "cta": {
+        "x": 20,
+        "y": 1183.8125,
+        "width": 280,
+        "height": 104
+      },
+      "nav": {
+        "x": 0,
+        "y": 429.5,
+        "width": 320,
+        "height": 138.5
+      },
+      "reserved": 139,
+      "plan": {
+        "x": 20,
+        "y": 12063.21875,
+        "width": 280,
+        "height": 742.71875
+      },
+      "plans": {
+        "x": 20,
+        "y": 12063.21875,
+        "width": 280,
+        "height": 2208.96875
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "text": 200,
+      "viewport": [
+        390,
+        844
+      ],
+      "client": 390,
+      "document": 390,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 95.1875,
+        "width": 390,
+        "height": 1494.828125
+      },
+      "cta": {
+        "x": 20,
+        "y": 1196.234375,
+        "width": 350,
+        "height": 65
+      },
+      "nav": {
+        "x": 0,
+        "y": 734.40625,
+        "width": 390,
+        "height": 109.59375
+      },
+      "reserved": 110,
+      "plan": {
+        "x": 20,
+        "y": 10536.234375,
+        "width": 350,
+        "height": 646.734375
+      },
+      "plans": {
+        "x": 20,
+        "y": 10536.234375,
+        "width": 350,
+        "height": 2010.609375
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "text": 200,
+      "viewport": [
+        768,
+        1024
+      ],
+      "client": 768,
+      "document": 768,
+      "overflow": [],
+      "small": [],
+      "clippedCategoryLabels": 0,
+      "hero": {
+        "x": 0,
+        "y": 53.59375,
+        "width": 768,
+        "height": 1291.5
+      },
+      "cta": {
+        "x": 32,
+        "y": 958.3125,
+        "width": 309.25,
+        "height": 65
+      },
+      "nav": {
+        "x": 0,
+        "y": 914.40625,
+        "width": 768,
+        "height": 109.59375
+      },
+      "reserved": 110,
+      "plan": {
+        "x": 32,
+        "y": 9676.484375,
+        "width": 704,
+        "height": 325.1875
+      },
+      "plans": {
+        "x": 32,
+        "y": 9676.484375,
+        "width": 704,
+        "height": 1007.5625
+      },
+      "sections": [
+        "accueil",
+        "histoire",
+        "menu",
+        "formules",
+        "contact"
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "name": "320×568",
+      "violations": []
+    },
+    {
+      "name": "390×844",
+      "violations": []
+    },
+    {
+      "name": "768×1024",
+      "violations": []
+    },
+    {
+      "name": "1024×768",
+      "violations": []
+    },
+    {
+      "name": "1440×1000",
+      "violations": []
+    },
+    {
+      "name": "844×390",
+      "violations": []
+    },
+    {
+      "name": "320×568 texte 200%",
+      "violations": []
+    },
+    {
+      "name": "390×844 texte 200%",
+      "violations": []
+    },
+    {
+      "name": "768×1024 texte 200%",
+      "violations": []
+    },
+    {
+      "name": "panier 320px",
+      "violations": []
+    }
+  ],
+  "errors": []
+}

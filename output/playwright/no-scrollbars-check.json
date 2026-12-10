@@ -1,0 +1,23 @@
+{
+  "layouts": [
+    {
+      "width": 390,
+      "hidden": true,
+      "keyboardScroll": true
+    },
+    {
+      "width": 768,
+      "hidden": true,
+      "keyboardScroll": true
+    },
+    {
+      "width": 1440,
+      "hidden": true,
+      "keyboardScroll": true
+    }
+  ],
+  "pageWheel": true,
+  "horizontalCategories": true,
+  "mobileMenuWheel": true,
+  "cartScroll": true
+}
